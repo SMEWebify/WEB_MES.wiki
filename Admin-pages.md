@@ -1,25 +1,25 @@
 admin page here
 
-# General setting
+## General setting 
 Company information | Activity Sector | E-mail Template | Document Numbering | Timeline informations
 
-# Customers/providers
+## Customers/providers
 Companies | Adresse | Contacts | Activity Sector | Coment
 
-# Setting times
+## Setting times
 Machine event | Improduct time | Absence |Banck holiday | Hourly models
 
-# Employees
+## Employees
 Employees | Rights
 
-# Method
+## Method
 Services | Ressources | Section | Location in workshop
 
-# Study
+## Study
 Article | Technical cut | Nomenclature | Sub assemblies | Purchase | Sales | Accouting allocations | Comment | Unit | Familly
 
-# Quality
+## Quality
 Measuring devices | Failing | Causes | Correction
 
-# Accouting
+## Accouting
 Payment condition | Payment choice | VAT | Accouting allocations | Timeline paiement | Delevery mode
